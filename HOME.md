@@ -27,4 +27,9 @@ The test bench of the switch is shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20test%20bench.png)
 
 The output waveform of the switch circuit is also shown below
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20waveform.png)
+
+##**2-bit DAC**
+2-bit DAC is designed using 3 switch circuits
+The schematic of the 2-bit DAC is shown below
 ![](
