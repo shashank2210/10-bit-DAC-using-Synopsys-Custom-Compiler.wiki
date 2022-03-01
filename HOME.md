@@ -150,6 +150,42 @@ The test bench of the 8-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/8-bit%20DAC%20test%20bench.png)
 
-The output waveform of the 7-bit DAC is as shown below
+The output waveform of the 8-bit DAC is as shown below
+
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/8-bit%20DAC%20waveform.png)
+
+# **9-bit DAC**
+9-bit DAC is designed using two units of 8-bit DAC and one unit of switch as sub-circuit
+The schematic of the 9-bit DAC is as shown below
+
+![](
+
+The symbolic representation of the 9-bit DAC is as shown below
+
+![](
+
+The test bench of the 9-bit DAC is as shown below
+
+![](
+
+The output waveform of the 9-bit DAC is as shown below
+
+![](
+
+# **10-bit DAC**
+10-bit DAC is designed using two units of 9-bit DAC and one unit of switch as sub-circuit
+The schematic of the 10-bit DAC is as shown below
+
+![](
+
+The symbolic representation of the 10-bit DAC is as shown below
+
+![](
+
+The test bench of the 10-bit DAC is as shown below
+
+![](
+
+The output waveform of the 10-bit DAC is as shown below
 
 ![](
