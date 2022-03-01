@@ -176,7 +176,7 @@ The output waveform of the 9-bit DAC is as shown below
 10-bit DAC is designed using two units of 9-bit DAC and one unit of switch as sub-circuit
 The schematic of the 10-bit DAC is as shown below
 
-![](
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/10-bit%20DAC%20schematic.png)
 
 The symbolic representation of the 10-bit DAC is as shown below
 
