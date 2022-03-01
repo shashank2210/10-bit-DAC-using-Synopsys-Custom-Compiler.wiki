@@ -47,7 +47,7 @@ The output waveform of the 2-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20waveform.png)
 
 # **3-bit DAC**
-3-bit DAC is designed using two units of 2-bit DAC and one unit of switch as sub-circuit
+3-bit DAC is designed using two units of 2-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 3-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/3-bit%20DAC%20schematic.png)
@@ -65,7 +65,7 @@ The output waveform of the 3-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/3-bit%20DAC%20waveform.png)
 
 # **4-bit DAC**
-4-bit DAC is designed using two units of 3-bit DAC and one unit of switch as sub-circuit
+4-bit DAC is designed using two units of 3-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 4-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/4-bit%20DAC%20schematic.png)
@@ -83,7 +83,7 @@ The output waveform of the 4-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/4-bit%20DAC%20waveform.png)
 
 # **5-bit DAC**
-5-bit DAC is designed using two units of 4-bit DAC and one unit of switch as sub-circuit
+5-bit DAC is designed using two units of 4-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 5-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/5-bit%20DAC%20schematic.png)
@@ -101,7 +101,7 @@ The output waveform of the 5-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/5-bit%20DAC%20waveform.png)
 
 # **6-bit DAC**
-6-bit DAC is designed using two units of 5-bit DAC and one unit of switch as sub-circuit
+6-bit DAC is designed using two units of 5-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 6-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/6-bit%20DAC%20schematic.png)
@@ -119,7 +119,7 @@ The output waveform of the 6-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/6-bit%20DAC%20waveform.png)
 
 # **7-bit DAC**
-7-bit DAC is designed using two units of 6-bit DAC and one unit of switch as sub-circuit
+7-bit DAC is designed using two units of 6-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 7-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/7-bit%20DAC%20schematic.png)
@@ -137,7 +137,7 @@ The output waveform of the 7-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/7-bit%20DAC%20waveform.png)
 
 # **8-bit DAC**
-8-bit DAC is designed using two units of 7-bit DAC and one unit of switch as sub-circuit
+8-bit DAC is designed using two units of 7-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 8-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/8-bit%20DAC%20schematic.png)
@@ -155,7 +155,7 @@ The output waveform of the 8-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/8-bit%20DAC%20waveform.png)
 
 # **9-bit DAC**
-9-bit DAC is designed using two units of 8-bit DAC and one unit of switch as sub-circuit
+9-bit DAC is designed using two units of 8-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 9-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/9-bit%20DAC%20schematic.png)
@@ -173,7 +173,7 @@ The output waveform of the 9-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/9-bit%20DAC%20waveform.png)
 
 # **10-bit DAC**
-10-bit DAC is designed using two units of 9-bit DAC and one unit of switch as sub-circuit
+10-bit DAC is designed using two units of 9-bit DAC and one unit of switch as sub-circuit.
 The schematic of the 10-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/10-bit%20DAC%20schematic.png)
