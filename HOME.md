@@ -24,23 +24,33 @@ The symbol of the switch generated using Symbol Editor is shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20Symbol.png)
 
 The test bench of the switch is shown below
+
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20test%20bench.png)
 
 The output waveform of the switch circuit is also shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20waveform.png)
 
-##**2-bit DAC**
+## **2-bit DAC**
 2-bit DAC is designed using 3 switch circuits
 The schematic of the 2-bit DAC is shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20schematic.png)
+
 The symbolic representation of the 2-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20symbol.png)
+
 The test bench of the 2-bit DAC is as shown below
+
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20test%20bench.png)
+
 The output waveform of the 2-bit DAC is as shown below
+
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20waveform.png)
 
-##**3-bit DAC**
+## **3-bit DAC**
 3-bit DAC is designed using two units of 2-bit DAC and one unit of switch as sub-circuit
 The schematic of the 2-bit DAC is as shown below
+
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/3-bit%20DAC%20schematic.png)
+
+The symbolic representation of the 3-bit DAC is as shown below
 ![](
