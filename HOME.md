@@ -48,7 +48,7 @@ The output waveform of the 2-bit DAC is as shown below
 
 ## **3-bit DAC**
 3-bit DAC is designed using two units of 2-bit DAC and one unit of switch as sub-circuit
-The schematic of the 2-bit DAC is as shown below
+The schematic of the 3-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/3-bit%20DAC%20schematic.png)
 
@@ -61,5 +61,11 @@ The test bench of the 3-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/3-bit%20DAC%20test%20bench.png)
 
 The output waveform of the 3-bit DAC is as shown below
+
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/3-bit%20DAC%20waveform.png)
+
+## **4-bit DAC**
+4-bit DAC is designed using two units of 3-bit DAC and one unit of switch as sub-circuit
+The schematic of the 4-bit DAC is as shown below
 
 ![](
