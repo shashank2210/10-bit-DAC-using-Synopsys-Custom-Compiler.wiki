@@ -9,5 +9,5 @@ Digital to Analog Converter(DAC) is an electronic device, often an integrated ci
 In real world, most of the signals are analog in nature while the digital systems can understand only digital signals. Hence it becomes essential to convert real world analog signals into digital signals. This can be done using digital to analog converters(DACs). A digital to analog converter takes in digital bits as input and converts it into corresponding analog voltage.
 
 An n-bit Digital to Analog Converter (DAC) takes in n-bit digital input and converts it into corresponding analog voltage level with respect to the reference voltage. The potentiometric DAC used in the design uses the concept of Voltage Divider. It consists of 2^N equal resistors connencted in series. The basic architecture of an N-bit potentiometric DAC is shown in the figure below.
-![](https://drive.google.com/file/d/1z75zkkr570j_Tn22swIoYtpLs9Iw6Ifx/view?usp=sharing)
+
 
