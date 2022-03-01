@@ -1,5 +1,3 @@
-## **TABLE OF CONTENT**
-
 ## **ABSTRACT**
 Digital to Analog Converter(DAC) is an electronic device, often an integrated circuit, that converts a digital number into a corresponding analog voltage or current. In this project I have used bottom-up approach, viz, for designing n-bit DAC we need 2 sub-circuits of the (n-1)-bit DAC and a sub-circuit of switch. They are connected in such a manner that the low reference voltage of first (n-1)-bit DAC is connected to the high reference voltage of the second (n-1)-bit DAC. Output of both the DACs are given to the switch circuit such that output of first DAC is the input to the high reference voltage of the switch and output of the second DAC is the input to the low reference voltage of the switch. Output of the switch is the final analog output of the DAC.
 
@@ -19,3 +17,8 @@ An n-bit Digital to Analog Converter (DAC) takes in n-bit digital input and conv
 ## **PRE-LAYOUT SIMULATIONS**
 ## **Switch**
 The schematic of the switch circuit designed in the Synopsys Custom Compiler is shown below
+
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20schematic.png)
+
+The symbol of the switch generated using Symbol Editor is shown below
+![](
