@@ -21,4 +21,7 @@ The schematic of the switch circuit designed in the Synopsys Custom Compiler is 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20schematic.png)
 
 The symbol of the switch generated using Symbol Editor is shown below
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20Symbol.png)
+
+The test bench of the switch is shown below
 ![](
