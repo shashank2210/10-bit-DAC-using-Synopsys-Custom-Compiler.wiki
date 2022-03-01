@@ -24,4 +24,7 @@ The symbol of the switch generated using Symbol Editor is shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20Symbol.png)
 
 The test bench of the switch is shown below
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20test%20bench.png)
+
+The output waveform of the switch circuit is also shown below
 ![](
