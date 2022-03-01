@@ -34,4 +34,6 @@ The output waveform of the switch circuit is also shown below
 The schematic of the 2-bit DAC is shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20schematic.png)
  The symbolic representation of the 2-bit DAC is as shown below
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20symbol.png)
+The test bench of the 2-bit DAC is as shown below
 ![](
