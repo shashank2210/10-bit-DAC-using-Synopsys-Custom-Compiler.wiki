@@ -15,7 +15,7 @@ An n-bit Digital to Analog Converter (DAC) takes in n-bit digital input and conv
 * Synopsys 28nm PDK:  The Synopsys 28nm Process Design Kit(PDK) was used in creation and simulation of the above designed circuit.
 
 ## **PRE-LAYOUT SIMULATIONS**
-## **Switch**
+# **Switch**
 The schematic of the switch circuit designed in the Synopsys Custom Compiler is shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20schematic.png)
@@ -30,7 +30,7 @@ The test bench of the switch is shown below
 The output waveform of the switch circuit is also shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/Switch%20waveform.png)
 
-## **2-bit DAC**
+# **2-bit DAC**
 2-bit DAC is designed using 3 switch circuits
 The schematic of the 2-bit DAC is shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20schematic.png)
@@ -46,7 +46,7 @@ The output waveform of the 2-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/2-bit%20DAC%20waveform.png)
 
-## **3-bit DAC**
+# **3-bit DAC**
 3-bit DAC is designed using two units of 2-bit DAC and one unit of switch as sub-circuit
 The schematic of the 3-bit DAC is as shown below
 
@@ -64,7 +64,7 @@ The output waveform of the 3-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/3-bit%20DAC%20waveform.png)
 
-## **4-bit DAC**
+# **4-bit DAC**
 4-bit DAC is designed using two units of 3-bit DAC and one unit of switch as sub-circuit
 The schematic of the 4-bit DAC is as shown below
 
@@ -82,7 +82,7 @@ The output waveform of the 4-bit DAC is as shown below
 
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/4-bit%20DAC%20waveform.png)
 
-## **5-bit DAC**
+# **5-bit DAC**
 5-bit DAC is designed using two units of 4-bit DAC and one unit of switch as sub-circuit
 The schematic of the 5-bit DAC is as shown below
 
@@ -97,3 +97,11 @@ The test bench of the 5-bit DAC is as shown below
 ![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/5-bit%20DAC%20test%20bench.png)
 
 The output waveform of the 5-bit DAC is as shown below
+
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/5-bit%20DAC%20waveform.png)
+
+# **6-bit DAC**
+6-bit DAC is designed using two units of 5-bit DAC and one unit of switch as sub-circuit
+The schematic of the 6-bit DAC is as shown below
+
+![](
