@@ -94,4 +94,6 @@ The symbolic representation of the 5-bit DAC is as shown below
 
 The test bench of the 5-bit DAC is as shown below
 
-![](
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/5-bit%20DAC%20test%20bench.png)
+
+The output waveform of the 5-bit DAC is as shown below
