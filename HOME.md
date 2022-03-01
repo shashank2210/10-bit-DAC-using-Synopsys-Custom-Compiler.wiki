@@ -180,7 +180,7 @@ The schematic of the 10-bit DAC is as shown below
 
 The symbolic representation of the 10-bit DAC is as shown below
 
-![](
+![](https://github.com/shashank2210/10-bit-DAC-using-Synopsys-Custom-Compiler/blob/main/10-bit%20DAC%20symbol.png)
 
 The test bench of the 10-bit DAC is as shown below
 
